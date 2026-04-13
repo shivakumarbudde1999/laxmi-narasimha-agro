@@ -1,0 +1,8 @@
+ID,Test Case,Description,Status,Remarks
+TC01,Mobile Responsiveness,Check if the site is usable on small screens,Pass,Responsive breakpoints implemented in CSS.
+TC02,Navigation Links,Ensure all nav links scroll to the correct section,Pass,Standard anchor tags with smooth scroll CSS.
+TC03,Hero Section,Verify hero image and CTA visibility,Pass,High-quality hero image from assets/hero.png.
+TC04,Contact Form,Check if form inputs are valid and accessible,Pass,HTML5 validation and JS feedback loop added.
+TC05,Map Embed,Verify the location map is loading correctly,Pass,Google Maps iframe with Bhainsa coordinates.
+TC06,SEO Headings,Check for H1 and proper heading hierarchy,Pass,H1 present with relevant keywords.
+TC07,Performance,Verify fast loading times and asset optimization,Pass,Minimal JS and optimized font loading.
